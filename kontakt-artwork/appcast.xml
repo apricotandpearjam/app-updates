@@ -3,6 +3,22 @@
     <channel>
         <title>Kontakt Artwork</title>
         <item>
+            <title>1.2</title>
+            <pubDate>Wed, 16 Dec 2026 11:53:46 +0000</pubDate>
+            <sparkle:version>78</sparkle:version>
+            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Kontakt Artwork 1.2</h2><ul>
+<li>Libraries inside folders now show up. No more hunting for the ones tucked away.</li>
+<li>One artwork for a whole folder. Give every library inside it the same picture in one go.</li>
+<li>See the full name, find the files. Hover a tile for its whole name, then jump to it in Finder.</li>
+<li>Your order works in Kontakt 8. Set it here and it shows in Kontakt’s Default view.</li>
+<li>A quick hello to Default view. It explains why your order and artwork show there.</li>
+<li>Safer backups and restores. Your work gets more care.</li>
+</ul>]]></description>
+            <enclosure url="https://raw.githubusercontent.com/apricotandpearjam/app-updates/main/kontakt-artwork/KontaktArtwork-1.2.dmg" length="8246509" type="application/octet-stream" sparkle:edSignature="suZU/dZzx7bcoZKJKiPOK9khgIdo3GGDMproqT0SaAUJfdU0AnEh9fkNXANfzHkXLYA2UAeM83GZJN1PdI/3Dg=="/>
+        </item>
+        <item>
             <title>1.1.7</title>
             <pubDate>Mon, 23 Nov 2026 16:21:19 +0000</pubDate>
             <sparkle:version>11</sparkle:version>
