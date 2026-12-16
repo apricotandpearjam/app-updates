@@ -1,5 +1,13 @@
 # Kontakt Artwork
 
+## 1.2, 16 December 2026
+- Libraries inside folders now show up. No more hunting for the ones tucked away.
+- One artwork for a whole folder. Give every library inside it the same picture in one go.
+- See the full name, find the files. Hover a tile for its whole name, then jump to it in Finder.
+- Your order works in Kontakt 8. Set it here and it shows in Kontakt’s Default view.
+- A quick hello to Default view. It explains why your order and artwork show there.
+- Safer backups and restores. Your work gets more care.
+
 ## 1.1.7, 23 November 2026
 - A licence you have activated on your Mac now stays valid, whatever happens to the old online licence service later.
 - Licences now activate through our new licence provider. Keys you already have still work.
